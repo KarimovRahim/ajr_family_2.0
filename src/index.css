@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+/* Добавляем кастомные утилиты для прозрачности */
+@theme {
+  --color-white-5: rgba(255, 255, 255, 0.05);
+  --color-white-10: rgba(255, 255, 255, 0.1);
+  --color-white-15: rgba(255, 255, 255, 0.15);
+  --color-white-20: rgba(255, 255, 255, 0.2);
+  --color-white-25: rgba(255, 255, 255, 0.25);
+  --color-white-30: rgba(255, 255, 255, 0.3);
+  --color-white-35: rgba(255, 255, 255, 0.35);
+  --color-white-40: rgba(255, 255, 255, 0.4);
+  --color-white-45: rgba(255, 255, 255, 0.45);
+  --color-white-50: rgba(255, 255, 255, 0.5);
+  --color-white-55: rgba(255, 255, 255, 0.55);
+  --color-white-60: rgba(255, 255, 255, 0.6);
+  --color-white-65: rgba(255, 255, 255, 0.65);
+  --color-white-70: rgba(255, 255, 255, 0.7);
+  --color-white-75: rgba(255, 255, 255, 0.75);
+  --color-white-80: rgba(255, 255, 255, 0.8);
+  --color-white-85: rgba(255, 255, 255, 0.85);
+  --color-white-90: rgba(255, 255, 255, 0.9);
+}
+
+/* Утилиты для фона с прозрачностью */
+@utility bg-white-5 { background-color: rgba(255, 255, 255, 0.05); }
+@utility bg-white-10 { background-color: rgba(255, 255, 255, 0.1); }
+@utility bg-white-15 { background-color: rgba(255, 255, 255, 0.15); }
+@utility bg-white-20 { background-color: rgba(255, 255, 255, 0.2); }
+
+/* Утилиты для текста с прозрачностью */
+@utility text-white-25 { color: rgba(255, 255, 255, 0.25); }
+@utility text-white-30 { color: rgba(255, 255, 255, 0.3); }
+@utility text-white-35 { color: rgba(255, 255, 255, 0.35); }
+@utility text-white-40 { color: rgba(255, 255, 255, 0.4); }
+@utility text-white-45 { color: rgba(255, 255, 255, 0.45); }
+@utility text-white-50 { color: rgba(255, 255, 255, 0.5); }
+@utility text-white-55 { color: rgba(255, 255, 255, 0.55); }
+@utility text-white-60 { color: rgba(255, 255, 255, 0.6); }
+@utility text-white-65 { color: rgba(255, 255, 255, 0.65); }
+@utility text-white-70 { color: rgba(255, 255, 255, 0.7); }
+@utility text-white-75 { color: rgba(255, 255, 255, 0.75); }
+@utility text-white-80 { color: rgba(255, 255, 255, 0.8); }
+@utility text-white-85 { color: rgba(255, 255, 255, 0.85); }
+
+/* Утилиты для границ с прозрачностью */
+@utility border-white-10 { border-color: rgba(255, 255, 255, 0.1); }
+@utility border-white-15 { border-color: rgba(255, 255, 255, 0.15); }
+@utility border-white-20 { border-color: rgba(255, 255, 255, 0.2); }
+@utility border-white-30 { border-color: rgba(255, 255, 255, 0.3); }
+@utility border-white-40 { border-color: rgba(255, 255, 255, 0.4); }
+@utility border-white-50 { border-color: rgba(255, 255, 255, 0.5); }
+
+@keyframes shine {
+  0% { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+
+@keyframes shrink {
+  from { width: 100%; }
+  to { width: 0%; }
+}
+
+.animate-progress {
+  animation: shrink 3s linear forwards;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1c1f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #45C14A;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1F6E33;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}

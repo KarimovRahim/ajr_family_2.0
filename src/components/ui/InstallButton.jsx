@@ -105,16 +105,6 @@ const InstallButton = () => {
           <span className="hidden sm:inline">Установить</span>
         </motion.button>
 
-        {/* Кнопка закрытия */}
-        <motion.button
-          initial={{ opacity: 0, scale: 0 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ delay: 0.2 }}
-          onClick={handleClose}
-          className="absolute -top-1.5 -right-1.5 w-4 h-4 rounded-full bg-gray-700 hover:bg-gray-600 text-white flex items-center justify-center shadow-md transition-colors"
-        >
-          <X className="w-2.5 h-2.5" />
-        </motion.button>
       </motion.div>
     </AnimatePresence>
   );
